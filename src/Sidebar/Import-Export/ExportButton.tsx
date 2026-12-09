@@ -82,7 +82,7 @@ const ExportButton = (menuProps: ImportExportMenuProps) => {
 	return (
 		<Button variant="primary" onClick={handleExport} title={warningMessage}>
 			{warningMessage !== '' && <> ⚠️ </>}
-			<i className="bi bi-upload"> </i>
+			<i className="bi bi-download"> </i>
 			Export
 		</Button>
 	);

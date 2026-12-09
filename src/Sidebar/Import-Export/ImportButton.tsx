@@ -107,7 +107,7 @@ const ImportButton = (menuProps: ImportButtonProps) => {
 	return (
 		<>
 			<Button variant="primary" onClick={handleImportClick}>
-				<i className="bi bi-download"> </i>
+				<i className="bi bi-upload"> </i>
 				Import
 			</Button>
 			<input
