@@ -151,3 +151,8 @@ The first release of SUSI with a whole number of features:
 - Number Inputs are now text inputs, so chrome does not use decimal commas on European computers
 - "Emissions" Menu was renamed "Emissions Settings"
 - Mediums are now always required in SUSI to avoid mismatching edge confusion
+
+## v1.2.9
+
+- UI Changes:
+    - Switched Import and Export symbols

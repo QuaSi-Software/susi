@@ -21,7 +21,7 @@ test('Change Group Node Name', async ({ page }) => {
 	await page.locator('.react-flow__pane').click({
 		button: 'right',
 	});
-	await page.getByRole('button', { name: ' Create Component Group' }).click();
+	await page.getByRole('button', { name: /Create Component Group/ }).click();
 	const groupNode = page.locator('.react-flow__node');
 	await groupNode.dblclick();
 	await page.getByText('Edit Component').click();
@@ -53,7 +53,7 @@ test('Undo Create Node', async ({ page }) => {
 	await dragNodeIn(page, 'Bus');
 	await dragNodeIn(page, 'Grid Supply', 300, 300);
 	await expect(page.getByText('GRSU_01')).toHaveCount(1);
-	await page.getByRole('button', { name: ' Undo' }).click();
+	await page.getByRole('button', { name: /Undo/ }).click();
 	await expect(page.getByText('GRSU_01')).toHaveCount(0);
 });
 

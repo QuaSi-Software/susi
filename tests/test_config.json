@@ -10,6 +10,7 @@
 				"capex_specific": "power_func:311.0,0.92",
 				"capex_specific_scale": 1,
 				"constant_energy_price": 0,
+        "constant_unmet_energy_price": 0,
 				"lifetime_years": 20,
 				"maintenance_inspection_price_change_rate_per_year": 0,
 				"maintenance_inspection_rate_per_year": 0.01,
